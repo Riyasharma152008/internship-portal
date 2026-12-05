@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Internship Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="list">
+  <div class="wrap">
+    <header class="top">
+      <a class="logo" href="index.html"><i aria-hidden="true"></i>Internship Hub</a>
+      <nav><a href="index.html">All internships</a></nav>
+    </header>
+  </div>
+
+  <main>
+    <section class="wrap hero">
+      <h1>Your first internship, <span>sorted.</span></h1>
+      <p>Search by role, city or skill, open a listing, and apply in a few clear steps.</p>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div id="ticker"></div></div>
+
+    <div class="wrap">
+      <form class="tools" id="filters" role="search">
+        <div class="field">
+          <label for="q">Search</label>
+          <input id="q" name="q" type="search" placeholder="Try “design” or “Python”">
+        </div>
+        <div class="field">
+          <label for="location">City</label>
+          <select id="location" name="location"></select>
+        </div>
+        <div class="field">
+          <label for="domain">Domain</label>
+          <select id="domain" name="domain"></select>
+        </div>
+        <div class="field">
+          <label for="mode">Work mode</label>
+          <select id="mode" name="mode">
+            <option value="">Any</option>
+            <option>Remote</option>
+            <option>Hybrid</option>
+            <option>Onsite</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="duration">Duration</label>
+          <select id="duration" name="duration">
+            <option value="">Any</option>
+            <option value="short">Up to 3 months</option>
+            <option value="mid">4 to 6 months</option>
+            <option value="long">7 months or more</option>
+          </select>
+        </div>
+        <button type="button" class="clear" id="clearFilters">Clear filters</button>
+      </form>
+
+      <p class="count" id="count" aria-live="polite"></p>
+      <div class="grid" id="grid"></div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
