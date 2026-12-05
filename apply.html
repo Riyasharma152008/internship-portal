@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Apply · Internship Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="apply">
+  <div class="wrap">
+    <header class="top">
+      <a class="logo" href="index.html"><i aria-hidden="true"></i>Internship Hub</a>
+      <nav><a href="index.html">All internships</a></nav>
+    </header>
+  </div>
+
+  <main class="wrap apply">
+    <a class="back" id="back" href="index.html">← Back to internship</a>
+    <h1>Apply in a minute</h1>
+    <p class="sub" id="sub">Loading internship…</p>
+
+    <div class="alert" id="formAlert" role="alert" hidden></div>
+
+    <form id="applyForm" novalidate>
+      <div class="field">
+        <label for="name">Full name</label>
+        <input id="name" name="name" autocomplete="name" required>
+        <p class="err" id="e-name"></p>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <p class="err" id="e-email"></p>
+      </div>
+      <div class="field">
+        <label for="phone">Phone (10 digits)</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="numeric" required>
+        <p class="err" id="e-phone"></p>
+      </div>
+      <div class="field">
+        <label for="resume">Resume link (optional)</label>
+        <input id="resume" name="resume" type="url" placeholder="https://">
+        <p class="hint">Use a shared link to your PDF or DOCX.</p>
+        <p class="err" id="e-resume"></p>
+      </div>
+      <div class="field">
+        <label for="note">Cover note</label>
+        <textarea id="note" name="note" maxlength="300" placeholder="Why this role? A few sentences is enough."></textarea>
+        <p class="err" id="e-note"></p>
+      </div>
+      <button class="btn" id="submitBtn" type="submit">Submit application</button>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
